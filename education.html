@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Education | K M Ismail Safa</title>
+<meta name="description" content="Academic credentials, training and certifications of K M Ismail Safa.">
+<link rel="stylesheet" href="style.css">
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg)}
+.degrees{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.degree-btn{font:inherit;font-size:16px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 18px;cursor:pointer;display:flex;align-items:center;gap:10px;text-align:left}
+.degree-btn::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .25s}
+.degree-btn:hover{border-color:var(--accent)}
+.degree-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.degree-btn[aria-expanded="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.degree-btn[aria-expanded="true"]::after{transform:rotate(-135deg) translateY(-2px)}
+.reveal{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.reveal.open{grid-template-rows:1fr}
+.reveal>div{overflow:hidden;min-height:0}
+.banner{border-radius:12px;overflow:hidden;background:#17201d;color:#fff}
+.banner img{display:block;width:100%;height:auto}
+.banner-text{padding:22px 26px 24px;border-top:3px solid var(--accent)}
+.banner h3{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.4rem,4.5vw,2rem);line-height:1.2;margin-bottom:6px}
+.banner .degree-name{font-size:15px;opacity:.9;margin-bottom:12px}
+.banner ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
+.banner li span{opacity:.75}
+.hint{color:var(--muted);font-size:15px;margin-bottom:14px}
+.cert{display:flex;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line)}
+.cert:last-child{border-bottom:0}
+.cert .when{color:var(--accent);font-weight:600;font-size:15px}
+@media (prefers-reduced-motion:reduce){.reveal,.degree-btn::after{transition:none}}
+</style>
+<noscript><style>.reveal{grid-template-rows:1fr;margin-bottom:16px}.degree-btn{display:none}</style></noscript>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="education.html" class="current" aria-current="page">Education</a>
+  <a href="experience.html">Experience</a>
+  <a href="index.html#research">Research</a>
+  <a href="skills.html">Skills</a>
+  <a href="eca.html#leadership">Leadership</a>
+  <a href="achievements.html#achievements">Achievements</a>
+  <a href="index.html#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+<div class="page-head">
+  <h1>Education</h1>
+  <p>Academic credentials, training and certifications.</p>
+</div>
+
+<section id="credentials">
+  <h2>Academic Credentials</h2>
+  <p class="hint">Select a degree to see the institution and details.</p>
+
+  <div class="degrees" role="group" aria-label="Degrees">
+    <button class="degree-btn" id="btn-bsc" aria-expanded="false" aria-controls="panel-bsc">Bachelor of Science in Economics</button>
+    <button class="degree-btn" id="btn-hsc" aria-expanded="false" aria-controls="panel-hsc">Higher Secondary Certificate (H.S.C)</button>
+    <button class="degree-btn" id="btn-ssc" aria-expanded="false" aria-controls="panel-ssc">Secondary School Certificate (S.S.C)</button>
+  </div>
+
+  <div class="reveal" id="panel-bsc" role="region" aria-labelledby="btn-bsc">
+    <div>
+      <div class="banner">
+        <img src="uiu.jpg" alt="United International University campus and logo">
+        <div class="banner-text">
+          <h3>United International University</h3>
+          <p class="degree-name">Bachelor of Science in Economics</p>
+          <ul>
+            <li><span>Location:</span> Dhaka, Bangladesh</li>
+            <li><span>Duration:</span> June 2022 – Present</li>
+            <li><span>Scholarship:</span> Merit-based 25% tuition waiver</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reveal" id="panel-hsc" role="region" aria-labelledby="btn-hsc">
+    <div>
+      <div class="banner">
+        <img src="bmarpc.jpg" alt="Birshrestha Munshi Abdur Rouf Public College campus and logo">
+        <div class="banner-text">
+          <h3>Birshrestha Munshi Abdur Rouf Public College</h3>
+          <p class="degree-name">Higher Secondary Certificate (H.S.C)</p>
+          <ul>
+            <li><span>Location:</span> Dhaka, Bangladesh</li>
+            <li><span>Board:</span> Dhaka Board</li>
+            <li><span>Completed:</span> 2020</li>
+            <li><span>GPA:</span> 5.00 / 5.00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reveal" id="panel-ssc" role="region" aria-labelledby="btn-ssc">
+    <div>
+      <div class="banner">
+        <img src="bmarpc.jpg" alt="Birshrestha Munshi Abdur Rouf Public College campus and logo">
+        <div class="banner-text">
+          <h3>Birshrestha Munshi Abdur Rouf Public College</h3>
+          <p class="degree-name">Secondary School Certificate (S.S.C)</p>
+          <ul>
+            <li><span>Location:</span> Dhaka, Bangladesh</li>
+            <li><span>Board:</span> Dhaka Board</li>
+            <li><span>Completed:</span> 2018</li>
+            <li><span>GPA:</span> 4.94 / 5.00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <h2>Training &amp; Certifications</h2>
+  <div class="cert">
+    <div>
+      <h3>Qualitative Analysis with NVivo</h3>
+      <p class="meta">Datascape Academy</p>
+    </div>
+    <span class="when">September 2026</span>
+  </div>
+  <div class="cert">
+    <div>
+      <h3>Understanding Climate Policy: UNFCCC to Paris Agreement</h3>
+      <p class="meta">Brighters Society Bangladesh</p>
+    </div>
+    <span class="when">June 2026</span>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 K M Ismail Safa</div></footer>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.degree-btn');
+  function setOpen(btn, open) {
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.getElementById(btn.getAttribute('aria-controls')).classList.toggle('open', open);
+  }
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var wasOpen = btn.getAttribute('aria-expanded') === 'true';
+      btns.forEach(function (b) { setOpen(b, false); });
+      if (!wasOpen) {
+        setOpen(btn, true);
+        document.getElementById(btn.getAttribute('aria-controls')).scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+  });
+  var h = (location.hash || '').replace('#', '');
+  if (h) { var t = document.getElementById('btn-' + h); if (t) setOpen(t, true); }
+})();
+</script>
+</body>
+</html>
